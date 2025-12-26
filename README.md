@@ -1,8 +1,1 @@
-Sekcja 1
-
-
-Sekcja 2
-
-
-Sekcja3
-
+zmiana w nowej galezi
